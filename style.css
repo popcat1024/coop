@@ -1,0 +1,12 @@
+@font-face { font-family: DynaPuff; src: url(DynaPuff.ttf); font-weight: 400 700; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #FFF6E6; color: #231815; font: 17px/1.5 DynaPuff, "Comic Sans MS", sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 20px 56px; }
+header { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 26px; }
+header img { width: 72px; height: auto; display: block; }
+h1 { margin: 0; font-size: 38px; line-height: 1.1; font-weight: 600; text-wrap: balance; }
+h2 { margin: 26px 0 4px; font-size: 21px; line-height: 1.2; font-weight: 600; }
+.card { background: #FFFBF2; border: 3px solid #231815; border-radius: 22px; box-shadow: 0 5px 0 #231815; padding: 4px 22px 22px; }
+p { margin: 0; }
+a { color: #A8331D; }
+.small { margin-top: 24px; font-size: 14px; color: #6A5F58; }
